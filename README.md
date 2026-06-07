@@ -1,0 +1,1 @@
+# MediCore-Intelligent-Hospital-Resource-Management-System

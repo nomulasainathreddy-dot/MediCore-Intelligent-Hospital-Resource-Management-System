@@ -1,1 +1,1 @@
-# MediCore-Intelligent-Hospital-Resource-Management-System
+HealthNet_DSA
